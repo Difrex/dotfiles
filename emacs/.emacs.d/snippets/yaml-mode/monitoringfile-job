@@ -1,0 +1,8 @@
+# -*- mode: snippet -*-
+# name: monitoringfile-job
+# key: job
+# --
+
+  - name: ${1:my_job_name}
+    targets:
+      - ${2:my_target}:${3:target port}

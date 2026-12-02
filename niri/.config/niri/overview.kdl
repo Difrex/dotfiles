@@ -1,0 +1,13 @@
+// Optionally, disable the workspace shadows in the overview.
+overview {
+    workspace-shadow {
+        // off
+        softness 40
+        spread 10
+        offset x=0 y=10
+        color "#222222"
+    }
+
+    backdrop-color "#444444"
+    zoom 0.5
+}

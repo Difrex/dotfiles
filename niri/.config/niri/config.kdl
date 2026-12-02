@@ -1,0 +1,23 @@
+// This config is in the KDL format: https://kdl.dev
+// "/-" comments out the following node.
+// Check the wiki for a full description of the configuration:
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Overview
+
+include "./common.kdl"
+
+include "./debug.kdl"
+
+include "./input.kdl"
+include "./output.kdl"
+include "./layout.kdl"
+include "./env.kdl"
+include "./workspaces.kdl"
+include "./window-rules.kdl"
+include "./layer-rules.kdl"
+include "./animations.kdl"
+include "./overview.kdl"
+include "./recent-windows.kdl"
+include "./binds.kdl"
+include "./autostart.kdl"
+
+include "./noctalia.kdl"

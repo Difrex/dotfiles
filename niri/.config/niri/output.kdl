@@ -1,0 +1,21 @@
+// You can configure outputs by their name, which you can find
+// by running `niri msg outputs` while inside a niri instance.
+// The built-in laptop monitor is usually called "eDP-1".
+// Find more information on the wiki:
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Outputs
+
+output "Samsung Electric Company LC34G55T H1AK500000" {
+    scale 1
+    position x=-1920 y=0
+}
+
+output "eDP-1" {
+    scale 1.1
+    // position x=-2400 y=0
+}
+
+// Monitor binds
+binds {
+    Mod+Alt+Shift+H         { focus-monitor-left; }
+    Mod+Alt+Shift+Semicolon { focus-monitor-right; }
+}

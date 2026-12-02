@@ -1,0 +1,127 @@
+// Window rules let you adjust behavior for individual windows.
+// Find more information on the wiki:
+// https://github.com/YaLTeR/niri/wiki/Configuration:-Window-Rules
+
+window-rule {
+    // Rounded corners for a modern look.
+    // geometry-corner-radius 7
+    geometry-corner-radius 0
+
+    // Clips window contents to the rounded corner boundaries.
+    clip-to-geometry true
+
+    // popups {
+    //     opacity 0.5
+
+    //     background-effect {
+    //         blur true
+    //         xray true
+    //     }
+    // }
+}
+
+window-rule {
+    match app-id="dev.noctalia.Noctalia"
+    open-floating true
+    default-column-width { fixed 1080; }
+    default-window-height { fixed 920; }
+}
+
+// Secrets
+window-rule {
+    match app-id=r#"^org\.keepassxc\.KeePassXC$"#
+    match app-id=r#"^org\.gnome\.World\.Secrets$"#
+
+    block-out-from "screen-capture"
+
+    // Use this instead if you want them visible on third-party screenshot tools.
+    // block-out-from "screencast"
+}
+
+// Firefox
+window-rule {
+    match at-startup=true app-id="firefox"
+    open-on-workspace "web"
+    default-column-width { proportion 0.65; }
+}
+
+// Zen
+window-rule {
+    match app-id="zen"
+    open-on-workspace "web"
+    default-column-width { proportion 0.65; }
+}
+
+// Telegram
+window-rule {
+    match at-startup=true app-id=r#"^org\.telegram\.desktop$"#
+    open-on-workspace "chat"
+    default-column-width { proportion 0.50; }
+}
+
+// Matrix
+window-rule {
+    match at-startup=true app-id=r#"^im\.riot\.Riot$"#
+    open-on-workspace "chat"
+    default-column-width { proportion 0.50; }
+}
+
+// Emacs
+window-rule {
+    match at-startup=true app-id="emacs"
+    open-on-workspace "emacs"
+    default-column-width { proportion 0.65; }
+}
+
+window-rule {
+    match app-id="emacs"
+
+    opacity 0.85
+    background-effect {
+        blur true
+        xray false
+    }
+}
+
+// Terminal
+window-rule {
+    match at-startup=true app-id="Alacritty"
+    open-on-workspace "term"
+}
+
+window-rule {
+    match app-id="Alacritty"
+
+    background-effect {
+        blur true
+        xray false
+    }
+}
+
+// Steam
+window-rule {
+    match app-id="steam" is-floating=true
+}
+
+// Screencasts
+window-rule {
+    match is-window-cast-target=true
+
+    focus-ring {
+        active-color "#f38ba8"
+        inactive-color "#7d0d2d"
+    }
+
+    border {
+        inactive-color "#7d0d2d"
+    }
+
+    shadow {
+        color "#7d0d2d70"
+    }
+
+    tab-indicator {
+        active-color "#f38ba8"
+        inactive-color "#7d0d2d"
+    }
+}

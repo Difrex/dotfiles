@@ -1,0 +1,28 @@
+# -*- mode: snippet -*-
+# name: monitoringfile-ealert
+# key: ealert
+# --
+  - name: ${1:AlertName}
+    type: ${2:elastic}
+    severity: ${3:warning}
+    query_type: ${4:frequency}
+    for: ${5:5m}
+    score: ${6:50}
+    query_key: ${7:source_fqdn}
+
+    index: ${8:"metricbeat*"}
+    expr: ${9:"system.load.norm.5"}
+
+    summary: ${10:"Alert {0} description"}
+    summary_args:
+      - ${11:source_fqdn}
+    description: ${12:Alert description}
+
+    fields:
+      fqdn: source_fqdn
+      resource: source_fqdn
+      environment: source_env
+      env: source_env
+
+    labels:
+      show_labels: "false"

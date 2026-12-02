@@ -1,0 +1,37 @@
+// Add lines like this to spawn processes at startup.
+// Note that running niri as a session supports xdg-desktop-autostart,
+// which may be more convenient to use.
+// See the binds section below for more spawn examples.
+// spawn-at-startup "alacritty" "-e" "fish"
+
+spawn-at-startup "/home/difrex/.local/bin/noctalia"
+
+// Polkit agent
+spawn-at-startup "/usr/libexec/polkit-kde-authentication-agent-1"
+
+// Desktop portal
+spawn-at-startup "/usr/libexec/xdg-desktop-portal-gnome"
+
+// Lock
+// spawn-at-startup "/home/difrex/.config/niri/scripts/idle.sh"
+
+// KDEConnect
+spawn-at-startup "kdeconnectd" "--replace"
+
+// Firefox
+// spawn-at-startup "firefox"
+
+// Zen browser
+spawn-at-startup "/home/difrex/.local/bin/zen"
+
+// Emacs
+spawn-at-startup "emacsclient" "-c"
+
+// Terminal
+spawn-at-startup "alacritty"
+
+// Telegram
+spawn-at-startup "telegram-desktop"
+
+// Matrix
+spawn-at-startup "flatpak" "run" "im.riot.Riot"

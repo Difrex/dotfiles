@@ -1,0 +1,21 @@
+# -*- mode: snippet -*-
+# name: monitoringfile-alert
+# key: alert
+# --
+  - name: ${1:AlertName}
+    type: ${2:prom}
+    severity: ${3:warning}
+
+    expr: ${4:up != 0}
+    for: 5m
+    score: 50
+    owner: ${5:sre}
+
+    summary: ${6:Alert title}
+    description: ${7:Alert description}
+
+    labels:
+      show_labels: "false"
+      env: "{{ $labels.env }}"
+      environment: "{{ $labels.env }}"
+      fqdn: "{{ $labels.fqdn }}"

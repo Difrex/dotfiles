@@ -1,0 +1,15 @@
+[general]
+import = ["~/.config/alacritty/themes/noctalia.toml"]
+
+[cursor.style]
+blinking = "On"
+shape = "beam"
+
+[font]
+size = 13.0
+
+[font.normal]
+family = "Go Mono"
+
+[window]
+opacity = 0.9
